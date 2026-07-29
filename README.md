@@ -15,6 +15,7 @@ Important Notice:(It is under constant development, and any contribution is welc
     You are advised to strictly go for given format to avoid any undesired result;
 <br>
 -------------------------------------------------------------------------------------------------------------------
+<br>
 Formats:# (You can use any name of the table, since there is only 1 table to workupon, and i havent deployed table_name verification!)
 <br>
 1) Select Statement:
